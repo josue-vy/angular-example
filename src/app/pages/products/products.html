@@ -1,0 +1,12 @@
+<h1>Nuestros Pinguinos<h1>
+<img src="">
+<section class="productos">
+    @for(producto of productos; track producto.id){
+        <article>
+            <img [src]="producto.imagen" [alt]="producto.nombre">
+            <h3>{{producto.nombre}}</h3>
+            <p>{{producto.descripcion}}</p>
+            <strong>{{producto.edad}}</strong>
+        </article>
+    }
+</section>
